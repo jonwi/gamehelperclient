@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Spiel Checker</string>
+    <string name="search_board_games">Brettspiele suchen…</string>
+    <string name="back">Zurück</string>
+    <string name="send">Senden</string>
+    <string name="ask_a_question">Stelle eine Frage…</string>
+    <string name="chat_welcome_message">Hallo! Ich bin dein %1$s-Assistent. Wie kann ich dir heute bei den Regeln helfen?</string>
+    <string name="chat_mock_response">Das ist eine gute Frage zu %1$s in %2$s! Ich schaue mal im Regelwerk für dich nach…</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Game Checker</string>
+    <string name="search_board_games">Search board games…</string>
+    <string name="back">Back</string>
+    <string name="send">Send</string>
+    <string name="ask_a_question">Ask a question…</string>
+    <string name="chat_welcome_message">Hi! I\'m your %1$s assistant. How can I help you with the rules today?</string>
+    <string name="settings">Settings</string>
+    <string name="backend_configuration">Backend Configuration</string>
+    <string name="backend_ip_address">Backend IP Address</string>
+    <string name="save">Save</string>
+</resources>
